@@ -1,129 +1,33 @@
-# Reamyboss.github.io
-🛡️ Shield Matrix Engine
+# Reamyboss — engineering and creative portfolio
 
-AI-powered sports prediction SaaS — built from scratch, zero paid APIs.
+A responsive, dependency-free portfolio website for Remilekun Adewunmi, a software developer and AI workflow builder based in Lagos, Nigeria. This website presents evidence-backed project snapshots and links to public source repositories or samples. It does not deploy the listed projects' backend services.
 
-What Is This?
-Shield Matrix Engine is a full-stack sports prediction platform that scrapes data from
-public sources, runs a Poisson probability model, and serves predictions through a
-REST API consumed by a Flutter mobile frontend.
-No paid APIs. No third-party keys. Just Python, math, and public data.
+Live portfolio: [reamyboss.github.io](https://reamyboss.github.io/).
 
-How It Works
-Public Sources (Wikipedia, Wikidata, RSS)
-        ↓
-  collector.py  ←  runs every 6 hours via scheduler.py
-        ↓
-  SQLite Database  (shield_matrix.db)
-        ↓
-  FastAPI Backend  (main.py + pipeline_engine.py)
-        ↓
-  Flutter Frontend  (shield_matrix/)
+## Selected work
 
-Data Sources
-SourceWhat We PullWikipedia REST APIMatch history, team info, tournament dataWikidata SPARQLStructured sports data, player recordsBBC Sport RSSLive fixtures, news, resultsSky Sports RSSMatch previews, updatesSeed DataWell-known team/player reference data
-All sources are free, public, and licensed for use.
+| Project | Status at December 2026 | Public evidence |
+|---|---|---|
+| Blocktracex | Verified alpha, 85 tests; four CI jobs passed | [Source and docs](https://github.com/Reamyboss/Blocktracex), [CI run](https://github.com/Reamyboss/Blocktracex/actions/runs/51484997579) |
+| ClipForgeAI | Windows local release candidate; source private; second-PC validation pending | [Permission-cleared editing practice samples](https://docs.google.com/document/d/1QAKkz7bV9PF7c6AfDDU2DI45R_N82I_PmAaA3FBiMcs/edit) |
+| Sports Intelligence | Local seven-sport hybrid research beta; 262 automated tests, browser-tested results & model checks; experimental forecasts | [Public football backend](https://github.com/Reamyboss/sports-intelligence) |
+| NaijaPulse | Development | [Source](https://github.com/Reamyboss/speed-news) |
+| Blocktracex Evidence Explorer | Cloud-tested prototype; no public release or Windows verification yet | [Core project](https://github.com/Reamyboss/Blocktracex), [Datasette upstream](https://github.com/simonw/datasette) |
 
-Tech Stack
-LayerTechnologyBackendPython 3.10+, FastAPIMobile FrontendFlutter / DartDatabaseSQLitePrediction EnginePoisson Distribution ModelSchedulerPython APSchedulerData CollectionRequests, BeautifulSoup, SPARQL
+Evidence Explorer's static sample reproduces synthetic test records, not real customer data. Datasette is by Simon Willison and contributors (Apache-2.0); the integration is distinct from the upstream framework. The old Shield Matrix demo is retained under `shield-matrix-demo/` as archived, unfeatured material.
 
-API Endpoints
-MethodEndpointDescriptionGET/Status + DB statsGET/teamsAll teams (filter by sport, league)GET/teams/{id}Single team detailsGET/matchesMatch results (filter by sport, league, team)GET/matches/h2h?home=Arsenal&away=ChelseaHead-to-head recordGET/playersPlayers (filter by team, sport)GET/standings?league=Premier+LeagueLeague tableGET/predict?home=Arsenal&away=ChelseaPoisson match predictionPOST/admin/collectTrigger manual data collectionGET/admin/statsDB breakdown by sport and league
+## Preview locally
 
-Prediction Model
-Shield Matrix uses a Poisson distribution model to predict match outcomes:
+Open `index.html` directly in any modern browser; no build step, runtime dependency or network request is required to render the page. Alternatively run:
 
-Calculates each team's attack strength and defence weakness
-Derives expected goals for home and away teams
-Generates win/draw/loss probabilities using Poisson math
-Returns percentage likelihood for each outcome
+```sh
+python -m http.server 8000
+```
 
+Open http://localhost:8000 in a browser. External project and contact links require internet access.
 
-Project Structure
-shield/
-├── main.py              # FastAPI routes + app entry point
-├── pipeline_engine.py   # Poisson prediction logic
-├── collector.py         # Data collection from public sources
-├── database.py          # SQLite setup and table creation
-├── scheduler.py         # Auto-runs collection every 6 hours
-├── requirements.txt     # Python dependencies
-├── index.html           # Web interface
-└── shield_matrix/       # Flutter mobile frontend
-    ├── lib/
-    ├── pubspec.yaml
-    └── ...
+## Contact
 
-Setup & Installation
-Prerequisites
+[LinkedIn](https://www.linkedin.com/in/remilekun-adewunmi-a940b8100/) · [GitHub](https://github.com/Reamyboss)
 
-Python 3.10+
-Flutter 3.0+
-Git
-
-Backend
-bash# Clone the repo
-git clone https://github.com/Reamyboss/shield-matrix-engine.git
-cd shield-matrix-engine
-
-# Create virtual environment
-python -m venv venv
-venv\Scripts\activate        # Windows
-source venv/bin/activate     # Mac/Linux
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run the server
-uvicorn main:app --reload --port 8000
-Visit http://localhost:8000 — API is live.
-Visit http://localhost:8000/docs — interactive API docs (auto-generated by FastAPI).
-Flutter Frontend
-bashcd shield_matrix
-flutter pub get
-flutter run
-Run Data Collector Manually
-bashpython collector.py
-
-Example Requests
-httpGET /predict?home=Arsenal&away=Chelsea
-GET /matches?sport=football&league=Premier+League
-GET /matches/h2h?home=Real+Madrid&away=Barcelona
-GET /standings?league=NBA
-GET /teams?sport=basketball
-
-Current Stats
-
-259+ matches indexed
-6-hour automated data refresh cycle
-Multi-league support: football and basketball
-v3.0 — prediction engine, pipeline, and Flutter frontend all connected
-
-
-Roadmap
-
- Core FastAPI backend
- SQLite database layer
- Data collection pipeline (Wikipedia, Wikidata, RSS)
- Poisson prediction engine
- Flutter mobile frontend
- Automated 6-hour scheduler
- API key authentication system
- User-facing free/pro tier
- RapidAPI marketplace listing
- Deployment to cloud server
-
-
-Monetization Plan
-TierFeaturesFree100 predictions/month, basic statsProUnlimited predictions, real-time data, advanced statsAPIList on RapidAPI as standalone product
-
-Author
-Built by ReamyBoss — self-taught developer from Lagos, Nigeria.
-
-GitHub: @Reamyboss
-Twitter/X: @hadekunex
-Portfolio: reamyboss.github.io
-
-
-License
-This project is open source for learning and portfolio purposes.
-Contact the author for commercial use.
+Project claims reflect the documented verification snapshot rather than guarantees of future performance or production readiness.
