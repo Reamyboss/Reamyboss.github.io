@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080e16">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230c1826'/%3E%3Cpath d='M16 17h16c16 0 17 18 3 21l13 11H37L23 37v12h-7zM23 24v7h9c7 0 7-7 0-7z' fill='%2356e6dc'/%3E%3C/svg%3E">
 <meta name="description" content="Remilekun Adewunmi — Python developer, AI workflow builder and short-form video editor in Lagos, Nigeria. Explore verified engineering milestones, real editing practice samples and remote services.">
 <link rel="canonical" href="https://reamyboss.github.io/">
 <meta property="og:type" content="website">
@@ -76,39 +77,62 @@ footer{border-top:1px solid var(--line);padding-block:26px;color:var(--muted);fo
 @media(max-width:760px){.hero,.card.featured,.about{grid-template-columns:1fr}.cards,.services{grid-template-columns:1fr}.hero-panel{padding:20px}.section-head{display:block}.section-head p{margin-top:10px}.extension{grid-template-columns:1fr}.nav{align-items:flex-start;flex-direction:column;gap:13px}.hero{padding-top:46px}.card.featured{gap:12px}}
 @media(max-width:360px){.metric strong{font-size:1.35rem}.metric{padding:10px}.btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Recruiter-first polish: self-contained static styles, no remote fonts or scripts. */
+:root{--bg:#0a111c;--panel:#111d2b;--panel2:#0c1724;--line:#2a4254;--ink:#f4f8fb;--muted:#aec0d0;--accent:#65eadb}
+body{background:radial-gradient(ellipse at 85% 4%,#173344 0,transparent 42rem),var(--bg)}
+header{position:relative;background:#0a111cec}
+.nav{min-height:74px}.brand{display:flex;align-items:center;gap:10px;font-family:var(--body);font-size:.8rem;line-height:1.15;letter-spacing:.08em}.brand .brand-mark{display:grid;place-items:center;background:#67ebdc;color:#07151b;font:900 1rem var(--mono);width:42px;height:42px;border-radius:10px;letter-spacing:-.06em}.brand .brand-name{color:var(--ink)}.brand-name small{font-size:.75rem;color:var(--muted)}
+nav a{font-weight:600;font-size:.94rem}nav a:hover{color:var(--ink)}
+.hero{padding-block:clamp(48px,8vw,90px) clamp(44px,6vw,72px);grid-template-columns:1.2fr .8fr}
+.availability{display:inline-flex;gap:8px;align-items:center;flex-wrap:wrap;padding:7px 12px;border-radius:999px;background:#112b31;border:1px solid #28655f;color:#a7f5eb;font-size:.82rem;font-weight:650;margin-bottom:24px}
+h1{font-size:clamp(2.75rem,6.2vw,5.5rem);font-weight:840;letter-spacing:-.075em;line-height:.99;margin-bottom:18px}
+h1 span{color:var(--accent)}.role-line{font-size:clamp(1.05rem,2vw,1.3rem);font-weight:720;color:var(--ink);margin:0 0 14px}.lede{max-width:38rem;font-size:clamp(1rem,1.8vw,1.14rem)}
+.btn{border-radius:10px;transition:background-color .13s,border-color .13s;text-align:center}.btn.primary{box-shadow:0 5px 24px #49d6c51c}
+.hero-panel{background:linear-gradient(135deg,#172b3b,#0e1926);border-radius:18px;padding:27px}.hero-panel h2{font-size:.85rem;letter-spacing:.06em}
+.hero-contact{display:flex;gap:17px;flex-wrap:wrap;padding-top:15px;border-top:1px solid var(--line);font-weight:640;font-size:.9rem}
+.section{padding-block:clamp(38px,6vw,68px)}.section[id]{scroll-margin-top:16px}.card{border-radius:16px;box-shadow:0 8px 28px #0002}.card .stamp{font-size:.74rem;line-height:1.4}
+.card h3{font-weight:750}.card p{line-height:1.6}.metric{padding:14px}.metric span{font-size:.85rem}
+.eyebrow{font-size:.81rem;letter-spacing:.075em}.section-head p{max-width:43ch}.terminal,.evidence-preview{border-radius:12px}
+.intro-card{margin-top:18px;display:grid;grid-template-columns:1fr 160px;gap:26px;align-items:center;border-radius:16px;border:1px solid var(--line);background:linear-gradient(130deg,#153042,#101e2b);padding:clamp(22px,4vw,32px)}
+.intro-card p{color:var(--muted);margin:0 0 16px}.intro-card .eyebrow{margin-bottom:5px;color:var(--accent)}.intro-visual{display:grid;justify-items:center;align-content:center;gap:4px;min-height:122px;border:1px solid #31556a;border-radius:12px;background:#0a1825;color:var(--accent)}.intro-visual span{font-size:.8rem;color:var(--muted)}.intro-visual b{font:700 .85rem var(--mono)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:38px}.nav{flex-direction:row;align-items:center;flex-wrap:wrap;gap:12px}.nav nav{width:100%;padding-top:12px;border-top:1px solid var(--line)}nav ul{gap:12px 20px}nav a{font-size:.88rem}.intro-card{grid-template-columns:1fr}.intro-visual{display:none}.hero-panel{padding:22px}}
+@media(max-width:420px){.hero .buttons .btn{flex:1 1 100%}.hero h1{font-size:clamp(2.75rem,11vw,3.6rem)}.section-callout .btn{width:100%}.sample-card{grid-template-columns:72px minmax(0,1fr)}.card .stamp{white-space:normal}.hero-contact{gap:10px}}
+@media print{body{color:#152331;background:#fff;font-size:11pt}header,.intro-visual,.buttons,.sample-art,.skip{display:none}h1 span,h2,h3,.metric strong{color:#152331}.section,.card,.evidence-preview,.hero-panel,.metric,.contact,.intro-card{background:#fff;box-shadow:none;border-color:#b8c4cb}.hero,.card.featured,.cards,.services,.about{display:block}.card{margin-bottom:14px;break-inside:avoid}.lede,.card p,.card .stamp,.role-line,.note,.about p,.section-head p,.contact p,.metric span{color:#354653}.section{padding:20px 0}.terminal{color:#354653;background:#eef2f5}.terminal strong{color:#152331}a{color:#135b7c}footer{color:#354653}}
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<div class="review-banner"><div class="wrap"><strong>Verified milestones</strong> · Projects are documented with dated evidence and clear release status.</div></div>
+
 <header><div class="wrap nav">
-<a class="brand" href="#top" aria-label="Reamyboss portfolio home">REAMY<span>/</span>BOSS</a>
+<a class="brand" href="#top" aria-label="Remilekun Adewunmi portfolio home"><span class="brand-mark" aria-hidden="true">RA</span> <span class="brand-name">REMILEKUN<br><small>ADEWUNMI</small></span></a>
 <nav aria-label="Main navigation"><ul><li><a href="#work">Projects</a></li><li><a href="#video-work">Video work</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li></ul></nav>
 </div></header>
 <main id="main">
 <div class="wrap">
 <section class="hero" id="top" aria-labelledby="headline">
-<div><p class="eyebrow">Remilekun Adewunmi · Lagos, Nigeria</p>
-<h1 id="headline">Building systems <span>with evidence.</span></h1>
-<p class="lede">Python software developer, AI workflow builder and short-form video editor. I turn problems into tested tools and clear deliverables, from codebase diagnostics and local video production to transparent data pipelines.</p>
-<div class="buttons"><a class="btn primary" href="#work">Explore my projects ↘</a><a class="btn" href="https://www.linkedin.com/in/remilekun-adewunmi-a940b8100/">Let's work together ↗</a><a class="btn" href="https://lnkd.in/p/eMNtF2Hm">Watch my introduction ↗</a></div>
-<div class="feature-summary"><span>Remote-first</span><span>Project-based experience</span><span>Local-first automation</span><span>Available for scoped freelance work</span></div>
+<div><p class="availability">Available for remote work <span>·</span> Lagos, Nigeria</p>
+<h1 id="headline">Remilekun <span>Adewunmi.</span></h1>
+<p class="role-line">Python developer · AI automation · Software QA</p>
+<p class="lede">I build tested software, automate workflows and edit short-form videos. Explore my projects, documented engineering evidence and real editing samples.</p>
+<div class="buttons"><a class="btn primary" href="#work">Explore projects</a><a class="btn" href="#contact">Contact me</a><a class="btn" href="#video-work">Watch my work</a></div>
+<div class="feature-summary" aria-label="Core strengths"><span>REST APIs</span><span>Databases</span><span>Automated testing</span><span>Offline-first tools</span></div>
 </div>
 <aside class="hero-panel" aria-label="Portfolio focus">
-<h2>Engineering focus</h2>
+<h2>How I can help</h2>
 <div class="focus-row"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="34" height="30" rx="5"/><path d="m10 15 7 5-7 5m11 0h10"/></svg><div><strong>Developer tools</strong><small>Codebase inspection &amp; testable workflows</small></div></div>
 <div class="focus-row"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="6" width="34" height="28" rx="5"/><path d="m16 14 12 6-12 6z"/></svg><div><strong>Creative automation</strong><small>Local AI-assisted video production</small></div></div>
 <div class="focus-row"><svg viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4v31h31M10 25l9-9 7 6 10-12"/><circle cx="19" cy="16" r="2"/><circle cx="26" cy="22" r="2"/></svg><div><strong>Data intelligence</strong><small>Transparent analysis and validation</small></div></div>
-<p class="marker">Open to remote roles &amp; freelance work</p>
+<div class="hero-contact"><a href="https://github.com/Reamyboss">GitHub profile</a><a href="https://www.linkedin.com/in/remilekun-adewunmi-a940b8100/">LinkedIn profile</a></div>
 </aside>
 </section>
 <section class="section" id="work" aria-labelledby="work-title">
-<div class="section-head"><div><p class="eyebrow">01 / Selected work</p><h2 id="work-title">Flagship projects.</h2></div><p>Working evidence, not inflated claims. Each milestone includes what is usable today and what still needs verification.</p></div>
+<div class="section-head"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Flagship projects.</h2></div><p>Selected software projects with practical use cases, test evidence and release status.</p></div>
 <div class="cards">
 <article class="card featured">
 <div><span class="stamp">Verified alpha · Public repository</span><h3>Blocktracex</h3><p>Engineering intelligence for software projects. A Python CLI inspects project structure, documentation and tests, then produces a health assessment and actionable recommendations to help developers understand unfamiliar repositories.</p>
 <ul class="tags"><li>Python</li><li>Typer</li><li>Rich</li><li>Pytest</li><li>GitHub Actions</li></ul>
-<div class="links"><a href="https://github.com/Reamyboss/Blocktracex">Source &amp; documentation ↗</a><a href="https://github.com/Reamyboss/Blocktracex/actions/runs/51484997579">Verified CI run ↗</a></div>
+<div class="links"><a href="https://github.com/Reamyboss/Blocktracex">Source &amp; documentation</a><a href="https://github.com/Reamyboss/Blocktracex/actions/runs/51484997579">Verified CI run</a></div>
 <div class="project-status"><p><b>Usable now:</b> Verified public alpha; Windows CLI tested on three project codebases.</p><p><b>Next:</b> Broader adoption trials, explicit licensing and Evidence Explorer validation.</p></div>
 </div>
 <div><div class="terminal"><strong>BLOCKTRACEX / CLI</strong><br><span class="muted">Workflow example</span><br><br>$ btx inspect --path .<br>$ btx architecture --path .<br>$ btx knowledge --path .</div>
@@ -119,55 +143,56 @@ footer{border-top:1px solid var(--line);padding-block:26px;color:var(--muted);fo
 <span class="stamp">Windows release candidate · Private source</span><h3>ClipForgeAI</h3><p>Offline short-form video workflow for selecting highlights, generating and translating subtitles, adding branding and exporting mobile-ready edits. Client Studio adds pause cleanup, organised revisions, logo/headline controls, safe-zone guidance and audio/caption QA.</p>
 <div class="metrics"><div class="metric"><strong>46</strong><span>Tests passed in Client Studio verification</span></div><div class="metric"><strong>41</strong><span>Tests passed for portable RC3</span></div></div>
 <ul class="tags"><li>Python</li><li>FFmpeg</li><li>Whisper</li><li>Desktop GUI</li></ul>
-<div class="links"><a href="#video-work">See editing practice portfolio ↓</a></div>
+<div class="links"><a href="#video-work">See editing practice portfolio</a></div>
 <div class="project-status"><p><b>Usable now:</b> Local RC3 clipping and caption export; Client Studio verified separately using permission-cleared interview footage.</p><p><b>Next:</b> Independent PC test and combined release packaging. The separate screen recorder still needs a live microphone and screen-switching test.</p></div>
 <p class="note">Private source. No claim of client-paid projects or CapCut feature parity.</p>
 </article>
 <article class="card">
 <span class="stamp testing">Local research beta · Experimental forecasts</span><h3>Sports Intelligence</h3><p>Evidence-led sports analytics with local history and online data refresh. The local beta covers seven sports and includes a match centre, team history, source timestamps, NBA player-availability reports and four chronological Python forecast candidates. The prospective evaluation preserves estimates before kickoff.</p>
-<div class="metrics"><div class="metric"><strong>262</strong><span>Automated tests passed, 26 Dec</span></div><div class="metric"><strong>22</strong><span>Research forecasts recorded before kickoff</span></div></div>
+<div class="metrics"><div class="metric"><strong>266</strong><span>Automated tests passed, 27 Dec</span></div><div class="metric"><strong>22</strong><span>Original paper forecasts settled against results</span></div></div>
 <ul class="tags"><li>Python</li><li>FastAPI</li><li>Data pipelines</li><li>Historical evaluation</li></ul>
-<div class="links"><a href="https://github.com/Reamyboss/sports-intelligence">Earlier public football backend ↗</a></div>
-<div class="project-status"><p><b>Usable now:</b> Local private research and evidence inspection. The 30-day paper evaluation is underway; no results claimed yet.</p><p><b>Next:</b> Independent acceptance testing, current-data coverage, confirmed lineups, forecast calibration and commercial data permissions.</p></div>
+<div class="links"><a href="https://github.com/Reamyboss/sports-intelligence">Earlier public football backend</a></div>
+<div class="project-status"><p><b>Usable now:</b> Local private research and evidence inspection. Verified in Edge on 27 Dec: separate Upcoming, Live and Results views, with independent outcome, totals, handicap and NBA period research. A 30-day paper evaluation is underway.</p><p><b>Next:</b> Independent acceptance testing, stronger coverage, verified period scores, forecast calibration and commercial data permissions.</p></div>
 <p class="note">The latest seven-sport build is not published. Experimental estimates are not betting advice or a validated predictive edge.</p>
 </article>
-<article class="card"><span class="stamp testing">Development</span><h3>NaijaPulse</h3><p>A Nigerian news platform in development, with an ingestion pipeline, source trust tiers, story deduplication and a committed AI-grounding test set. The tests check unsupported claims against a limited evaluation set, not overall publishing accuracy.</p><ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>Vitest</li></ul><div class="links"><a href="https://github.com/Reamyboss/speed-news">Development repository ↗</a></div></article>
+<article class="card"><span class="stamp testing">Development</span><h3>NaijaPulse</h3><p>A Nigerian news platform in development, with an ingestion pipeline, source trust tiers, story deduplication and a committed AI-grounding test set. The tests check unsupported claims against a limited evaluation set, not overall publishing accuracy.</p><ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Prisma</li><li>Vitest</li></ul><div class="links"><a href="https://github.com/Reamyboss/speed-news">Development repository</a></div></article>
 <article class="card featured">
 <div><span class="stamp testing">Tested cloud prototype · Extension</span><h3>Blocktracex Evidence Explorer</h3><p>Engineering reports should not disappear into scattered folders. Evidence Explorer collects structured Blocktracex reports into a local database and exposes a read-only browsing interface, so developers can compare assessments and inspect the records behind each score.</p>
 <div class="flow" aria-label="Workflow: report JSON to SQLite to Datasette"><span>Report JSON</span> → <span>SQLite</span> → <span>Datasette</span></div>
 <p>The integration rejects duplicate imports, supports auditable evidence records, and needs no AI API. A cloud test using Datasette 0.65.7 passed 99 combined checks (85 core, 14 extension). Laptop validation and public release remain pending.</p>
-<div class="links"><a href="https://github.com/Reamyboss/Blocktracex">Explore the core project ↗</a><a href="https://github.com/simonw/datasette">Upstream: Datasette ↗</a></div>
+<div class="links"><a href="https://github.com/Reamyboss/Blocktracex">Explore the core project</a><a href="https://github.com/simonw/datasette">Upstream: Datasette</a></div>
 <p class="note">Datasette is by Simon Willison and contributors, under Apache-2.0. Evidence Explorer is an integration of that upstream project, not an original framework.</p></div>
 <div class="evidence-preview"><p class="eyebrow">Static evidence sample</p><h3>ExampleProject</h3><p>Actual synthetic test records, reproduced from the cloud prototype database.</p>
 <table><caption style="text-align:left;color:var(--muted)">Structural assessment before and after adding project signals</caption><thead><tr><th scope="col">Report</th><th scope="col">Score</th><th scope="col">Status</th></tr></thead><tbody><tr><td>Knowledge</td><td>26/100</td><td>Critical</td></tr><tr><td>Dashboard</td><td><strong>90/100</strong></td><td>Excellent</td></tr></tbody></table>
 <div class="metrics"><div class="metric"><strong>2</strong><span>Imported reports</span></div><div class="metric"><strong>29</strong><span>Evidence rows</span></div></div><p class="note">This is a static sample, not a live backend. Scores reflect structural heuristics; actual code quality, coverage and security were not measured.</p></div>
 </article>
 </div>
-<p class="note">Project verification snapshot: 26 December 2026. Test results establish behaviour checked at each version, not a guarantee of defect-free software or commercial readiness. Private research data and client media are not published here.</p>
+<p class="note">Project verification snapshot: 27 December 2026. Test results establish behaviour checked at each version, not a guarantee of defect-free software or commercial readiness. Private research data and client media are not published here.</p>
 </section>
 <section class="section" id="video-work" aria-labelledby="video-title">
-<div class="section-head"><div><p class="eyebrow">02 / Video editing</p><h2 id="video-title">Short-form sample reel.</h2></div><p>Two distinct mobile-ready practice edits showing how I turn longer footage into concise clips.</p></div>
+<div class="section-head"><div><p class="eyebrow">Video editing</p><h2 id="video-title">Short-form sample reel.</h2></div><p>Two distinct mobile-ready practice edits showing how I turn longer footage into concise clips.</p></div>
 <div class="samples-grid">
-<article class="card sample-card"><div class="sample-art" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 2 18 10 4 18z"/></svg><span>~25 SEC</span></div><div><span class="stamp">Practice edit</span><h3>After the Launch</h3><p>Interview highlight with original speech and readable captions.</p><div class="links"><a href="https://drive.google.com/file/d/1znrEE_ga6j7iWV36taPfjSkY9ZuSdRtK/view">Watch sample ↗</a></div></div></article>
-<article class="card sample-card"><div class="sample-art" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 2 18 10 4 18z"/></svg><span>~22 SEC</span></div><div><span class="stamp">Practice edit</span><h3>Seeing It for Real</h3><p>A second interview highlight selected and edited as a standalone clip.</p><div class="links"><a href="https://drive.google.com/file/d/1T8k0-ywtbIvXfwdXtSxL_Z_n92rmg8Cr/view">Watch sample ↗</a></div></div></article>
+<article class="card sample-card"><div class="sample-art" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 2 18 10 4 18z"/></svg><span>~25 SEC</span></div><div><span class="stamp">Practice edit</span><h3>After the Launch</h3><p>Interview highlight with original speech and readable captions.</p><div class="links"><a href="https://drive.google.com/file/d/1znrEE_ga6j7iWV36taPfjSkY9ZuSdRtK/view">Watch sample</a></div></div></article>
+<article class="card sample-card"><div class="sample-art" aria-hidden="true"><svg viewBox="0 0 20 20" fill="currentColor"><path d="M4 2 18 10 4 18z"/></svg><span>~22 SEC</span></div><div><span class="stamp">Practice edit</span><h3>Seeing It for Real</h3><p>A second interview highlight selected and edited as a standalone clip.</p><div class="links"><a href="https://drive.google.com/file/d/1T8k0-ywtbIvXfwdXtSxL_Z_n92rmg8Cr/view">Watch sample</a></div></div></article>
 </div>
-<div class="section-callout"><a class="btn primary" href="https://lnkd.in/p/eMNtF2Hm">Watch my video introduction ↗</a><a class="btn" href="https://docs.google.com/document/d/1QAKkz7bV9PF7c6AfDDU2DI45R_N82I_PmAaA3FBiMcs/edit">Editing portfolio ↗</a><p>Source: <a href="https://commons.wikimedia.org/wiki/File:Interview_with_Dr._Eugene_Parker.webm">NASA interview with Dr. Eugene Parker (2018)</a>. Permission-cleared practice footage, not client-paid work. Play icons identify external samples.</p></div>
+<div class="intro-card"><div><p class="eyebrow">Meet the developer &amp; editor</p><h3>My 84-second introduction</h3><p>Hear about my work and practical approach in my own voice. The video opens separately, so the portfolio stays lightweight.</p><div class="buttons"><a class="btn primary" href="https://remilekun-adewunmi-portfolio.blocktracex-5196.chatgpt.site/introduction.mp4">Play video introduction</a><a class="btn" href="https://lnkd.in/p/eMNtF2Hm">LinkedIn version</a></div></div><div class="intro-visual" aria-hidden="true"><svg width="38" height="38" viewBox="0 0 40 40" fill="none"><rect x="3" y="5" width="34" height="30" rx="7" stroke="currentColor" stroke-width="2"/><path d="M16 13l12 7-12 7z" fill="currentColor"/></svg><b>84 SEC</b><span>My own voice</span></div></div><div class="section-callout"><a class="btn" href="https://docs.google.com/document/d/1QAKkz7bV9PF7c6AfDDU2DI45R_N82I_PmAaA3FBiMcs/edit">Editing portfolio</a><p>Source: <a href="https://commons.wikimedia.org/wiki/File:Interview_with_Dr._Eugene_Parker.webm">NASA interview with Dr. Eugene Parker (2018)</a>. Permission-cleared practice footage, not client-paid work. Play icons identify external samples.</p></div>
 </section>
 <section class="section" id="services" aria-labelledby="services-title">
-<div class="section-head"><div><p class="eyebrow">03 / What I can help with</p><h2 id="services-title">Practical services.</h2></div><p>Available for remote work and clearly scoped freelance assignments.</p></div>
+<div class="section-head"><div><p class="eyebrow">What I can help with</p><h2 id="services-title">Practical services.</h2></div><p>Available for remote work and clearly scoped freelance assignments.</p></div>
 <div class="services">
 <article class="card"><h3>Backend &amp; software automation</h3><p>Python APIs, data workflows, debugging, modular software and automated tests.</p></article>
 <article class="card"><h3>AI-assisted workflows</h3><p>Local-first transcription, document and project inspection automation, with clear quality checks.</p></article>
-<article class="card"><h3>Short-form video editing</h3><p>Mobile-ready cuts from supplied footage, readable captions, branding, audio cleanup and organised revisions. A clear brief, agreed turnaround and review round before final delivery.</p><a href="https://docs.google.com/document/d/1QAKkz7bV9PF7c6AfDDU2DI45R_N82I_PmAaA3FBiMcs/edit">See practice samples ↗</a></article>
+<article class="card"><h3>Short-form video editing</h3><p>Mobile-ready cuts from supplied footage, readable captions, branding, audio cleanup and organised revisions. A clear brief, agreed turnaround and review round before final delivery.</p><a href="https://docs.google.com/document/d/1QAKkz7bV9PF7c6AfDDU2DI45R_N82I_PmAaA3FBiMcs/edit">See practice samples</a></article>
 </div>
 </section>
 <section class="section" id="about" aria-labelledby="about-title">
-<div class="section-head"><div><p class="eyebrow">04 / About</p><h2 id="about-title">A builder in Lagos.</h2></div></div>
+<div class="section-head"><div><p class="eyebrow">About</p><h2 id="about-title">A builder in Lagos.</h2></div></div>
 <div class="about"><div><p>I have a Computer Science background and a practical, project-based approach to learning and building. My interests span Python software engineering, accessible AI tooling and real-world automation.</p><p>My goal is simple: create useful software, verify what works, document limitations clearly and improve through feedback.</p></div><div><h3>Tools used in my projects</h3><ul class="tags"><li>Python</li><li>FastAPI</li><li>JavaScript</li><li>TypeScript</li><li>SQL</li><li>Next.js</li><li>SQLite</li><li>FFmpeg</li><li>Pytest</li><li>Git &amp; GitHub</li></ul></div></div>
 </section>
-<section class="section" id="contact" aria-labelledby="contact-title"><div class="contact"><div><p class="eyebrow">05 / Let's collaborate</p><h2 id="contact-title">Have a project in mind?</h2><p>Open to remote junior Python/backend engineering, AI automation, software QA and short-form video editing assignments. Contact me on LinkedIn with your project brief.</p></div><div class="buttons"><a class="btn primary" href="https://www.linkedin.com/in/remilekun-adewunmi-a940b8100/">LinkedIn ↗</a><a class="btn" href="https://github.com/Reamyboss">GitHub ↗</a></div></div></section>
+<section class="section" id="contact" aria-labelledby="contact-title"><div class="contact"><div><p class="eyebrow">Let's collaborate</p><h2 id="contact-title">Let’s work together.</h2><p>Open to remote junior Python/backend roles, AI automation, software QA and editing assignments. Send me a project brief or opportunity on LinkedIn.</p></div><div class="buttons"><a class="btn primary" href="https://www.linkedin.com/in/remilekun-adewunmi-a940b8100/">LinkedIn</a><a class="btn" href="https://github.com/Reamyboss">GitHub</a></div></div></section>
 </div>
 </main>
-<footer><div class="wrap foot"><p>© 2026 Remilekun Adewunmi · Reamyboss</p><p>Built in Lagos, Nigeria · Status snapshot: 26 Dec 2026</p></div></footer>
+<footer><div class="wrap foot"><p>© 2026 Remilekun Adewunmi · Reamyboss</p><p>Built in Lagos, Nigeria · Updated 27 Dec 2026 · <a href="https://reamyboss.github.io/">GitHub version</a> · <a href="https://remilekun-adewunmi-portfolio.blocktracex-5196.chatgpt.site/">Backup site</a></p></div></footer>
 </body>
 </html>
+
